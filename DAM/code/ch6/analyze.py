@@ -17,6 +17,25 @@ def count_sentences(text):
 ##            count = count + 1
 ##    return count
 
+def count_syllables(words):
+    count = 0
+
+    for word in words:
+        word_count = count_syllables_in_word(word)
+        count = count + word_count
+        
+    return count
+
+def count_syllables_in_word(word):
+    count = 0
+    
+# Código heurístico:
+    if len(word) <= 3:
+        return 1
+
+    return count
+
+
 def compute_readability(text):
     total_words = 0
     total_sentences = 0
